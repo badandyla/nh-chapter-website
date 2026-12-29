@@ -230,9 +230,28 @@ section.alt .cal{background:var(--paper)}
 @media(max-width:700px){.cal iframe{height:480px}}
 
 /* embedded Google form */
-.formwrap{margin-top:4px}
-.formwrap iframe{width:100%;height:760px;border:0;display:block}
-@media(max-width:700px){.formwrap iframe{height:900px}}
+/* join form, our own markup posting to the chapter's Google Form */
+.joinform{margin-top:6px;display:block}
+.joinform label{
+  display:block;margin:22px 0 7px;font-size:11px;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--granite);font-weight:600;
+}
+.joinform label:first-child{margin-top:0}
+.joinform .opt{text-transform:none;letter-spacing:0;font-weight:400;color:#8b948f;font-size:11.5px}
+.joinform input{
+  width:100%;box-sizing:border-box;padding:12px 2px;border:0;border-bottom:1px solid var(--rule);
+  background:transparent;font-family:var(--sans);font-size:16px;color:var(--pine-deep);
+  transition:border-color .2s var(--ease);
+}
+.joinform input:focus{outline:none;border-bottom-color:var(--rust)}
+.joinform button{margin-top:34px;width:100%}
+.joinform .formerr{margin:20px 0 0;color:var(--rust);font-size:14px}
+.formdone{padding:6px 0 2px}
+.formdone h4{
+  font-family:var(--serif);font-weight:400;font-size:24px;letter-spacing:-.01em;
+  color:var(--pine);margin:0 0 10px;
+}
+.formdone p{margin:0;color:var(--granite)}
 
 /* officer photos and contact lines */
 .avatar.photo{

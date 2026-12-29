@@ -54,13 +54,31 @@
       <div class="panel rv">
         <h3 style="margin-bottom:6px">Join the chapter list</h3>
         <p class="note" style="margin:0 0 26px">This reaches both officers.</p>
-        <div class="formwrap">
-          <iframe
-            title="Join the chapter list form"
-            src="https://docs.google.com/forms/d/e/1FAIpQLSfRFtMziCSh_KGdCyRrAocxLj_62L7MYUk2woQCqi70Rx6vVw/viewform?embedded=true"
-            loading="lazy">Loading the form</iframe>
+        <form class="joinform" id="joinform" novalidate>
+          <label for="jf-name">Your name</label>
+          <input id="jf-name" name="entry.155778768" type="text" autocomplete="name" required>
+
+          <label for="jf-email">Email</label>
+          <input id="jf-email" name="entry.619925733" type="email" autocomplete="email" required>
+
+          <label for="jf-town">Town</label>
+          <input id="jf-town" name="entry.1921132107" type="text" autocomplete="address-level2">
+
+          <label for="jf-ngh">NGH member number <span class="opt">optional</span></label>
+          <input id="jf-ngh" name="entry.1317313688" type="text" inputmode="numeric">
+
+          <p class="formerr" id="jf-err" hidden>Please add your name and an email address.</p>
+          <button class="btn btn-ink" type="submit" id="jf-send">Add me to the list</button>
+        </form>
+
+        <div class="formdone" id="jf-done" hidden>
+          <h4>Thank you. You are on the list.</h4>
+          <p>Both officers can see this. We will send the meeting details as soon as they are set. If you need us before then, write to <a class="inline" href="mailto:nghnewhampshire@gmail.com">nghnewhampshire@gmail.com</a>.</p>
         </div>
-        <p class="note">If the form does not appear, <a class="inline" href="https://docs.google.com/forms/d/e/1FAIpQLSfRFtMziCSh_KGdCyRrAocxLj_62L7MYUk2woQCqi70Rx6vVw/viewform" target="_blank" rel="noopener">open it in a new tab</a>, or write to us directly at <a class="inline" href="mailto:nghnewhampshire@gmail.com">nghnewhampshire@gmail.com</a>.</p>
+
+        <p class="note" id="jf-fallback">Prefer not to use a form? Write to us directly at <a class="inline" href="mailto:nghnewhampshire@gmail.com">nghnewhampshire@gmail.com</a>.</p>
+
+        <iframe name="jf-sink" id="jf-sink" title="Form submission target" style="display:none" aria-hidden="true"></iframe>
       </div>
     </div>
   </div>
